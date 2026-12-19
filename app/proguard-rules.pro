@@ -1,0 +1,2 @@
+-keep class com.uad.android.data.model.** { *; }
+-keep class com.uad.android.data.shell.** { *; }
